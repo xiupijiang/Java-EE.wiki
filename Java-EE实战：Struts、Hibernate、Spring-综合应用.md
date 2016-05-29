@@ -9,3 +9,5 @@ Hibernate 框架是一个开放源代码的对象关系映射框架，它对 JDB
 Spring 框架解决了许多在Java EE 开发中常见的问题，极大的改进了效率并且减少了可能的错误。
 
 开发一个基于 Struts 2、Hibernate 4、Spring 3 的鲜花礼品网。开发环境为MyEclipse 2014+Tomcat 8.0+Mysql 5.6。
+
+[极客学院相关课程](http://ke.jikexueyuan.com/xilie/398)
